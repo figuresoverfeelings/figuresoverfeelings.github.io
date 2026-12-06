@@ -1,0 +1,17 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Figures Over Feelings",
+  "home_page_url": "https://figuresoverfeelings.com/",
+  "feed_url": "https://figuresoverfeelings.com/feed.json",
+  "description": "Short videos that put official statistics next to what people typically guess: guess the number, then see the official figure.",
+  "language": "en-GB",
+  "items": [
+    {
+      "id": "https://figuresoverfeelings.com/episodes/crime-victims/",
+      "url": "https://figuresoverfeelings.com/episodes/crime-victims/",
+      "title": "Crime victims: a poll's guess vs the Crime Survey figure",
+      "summary": "A UK poll's typical guess, then the official Crime Survey for England and Wales figure, with its period, its definition and what it leaves out.",
+      "date_published": "2026-12-06T00:00:00.000Z"
+    }
+  ]
+}
